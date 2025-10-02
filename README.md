@@ -15,6 +15,17 @@ This course takes a unique "bottom-up" approach to understanding LLMs by buildin
 - **Rigorous Yet Accessible**: Bridges abstract algebra and practical ML implementation
 - **Adaptive Support**: AI tutor adjusts to your learning pace and prior knowledge
 
+### How Course Content is Generated
+
+Each day's course material is synthesized through an AI-driven process:
+
+1. **Curriculum Review**: The AI analyzes the overall curriculum document to understand the day's learning objectives and how it fits into the broader narrative
+2. **Research & Synthesis**: The AI performs targeted searches for relevant mathematical concepts, research papers, and implementation details
+3. **Content Creation**: Using the gathered information, the AI synthesizes comprehensive Pluto notebooks with explanations, code examples, and exercises
+4. **Error Correction**: The AI reviews and cleans up any errors, ensuring mathematical accuracy and code correctness
+
+This iterative synthesis process allows the course to maintain consistency while adapting to pedagogical best practices and incorporating cutting-edge research.
+
 ## 📚 Curriculum Overview: 21-Day Journey
 
 ### Core Insight: The Algebra-Geometry-Statistics Triad
